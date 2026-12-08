@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz4You</title>
+    <link rel="stylesheet" href="stylegot.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia&effect=neon|outline|emboss|shadow-multiple">
+    <link rel="icon" type="image/x-icon" href="kep/kerdo.png">
+    <style>
+    body {
+      font-family: cursive;
+      font-size: 30px;
+          font-family: Arial, sans-serif;
+   background-image:url(kepek/house.jpg);
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-repeat: space;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    }
+
+    #glow {
+  font-size: 50px;
+  color: #fff;
+  text-align: center;
+  -webkit-animation: glow 1s ease-in-out infinite alternate;
+  -moz-animation: glow 1s ease-in-out infinite alternate;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #339cd9, 0 0 20px #fff, 0 0 30px #48adcf, 0 0 40px #043591, 0 0 50px #9db1d0, 0 0 60px #29c5e9, 0 0 70px #ffffff;
+  }
+  to {
+    text-shadow: 0 0 20px #fff, 0 0 30px #8aaeae, 0 0 40px #8198e2, 0 0 50px #2d93d7, 0 0 60px #82795b, 0 0 70px #303030, 0 0 80px #8ceae5;
+  }
+}
+    </style>
+</head>
+<body>   
+    <div class="container">
+        <div id="header">
+        <br>
+            <h1 id="glow">House4You</h1>
+            <hr>
+            <div id="questionNumber"></div>
+        </div>
+<br>
+        <div id="questionContainer">
+            <div id="question"></div>
+            
+            <img id="questionImage" src="" alt="Kép" style="display: none; max-width: 20%;">
+                <br>
+            <div id="answers">
+                <button id="answer0" class="answer" onclick="checkAnswer(0)"></button>
+                <button id="answer1" class="answer" onclick="checkAnswer(1)"></button>
+                <button id="answer2" class="answer" onclick="checkAnswer(2)"></button>
+                <button id="answer3" class="answer" onclick="checkAnswer(3)"></button>
+            </div>
+
+
+            
+            <div id="lifelineContainer">
+                <button id="felezesButton" onclick="useLifeline('felezes')">Felezés</button>
+                <button id="telefonButton" onclick="useLifeline('telefon')">Telefon</button>
+                <button id="tippButton" onclick="useLifeline('tipp')">Tipp</button>
+                <button id="extraLifeButton" onclick="useExtraLife()">Extra élet</button>
+                
+                
+            </div>
+
+            <div id="lives">
+                <img id="life1" src="kepek/house_life.png" alt="Élet">
+                <img id="life2" src="kepek/house_life.png" alt="Élet">
+                <img id="life3" src="kepek/house_life.png" alt="Élet">
+                <img id="life4" src="kepek/house_life.png" style="visibility: hidden;" alt="Élet">
+                <img id="life5" src="kepek/house_life.png" style="visibility: hidden;" alt="Élet">
+                
+            </div>
+        </div>
+    </div>    
+    <script src="house.js"></script>
+</body>
+</html>
